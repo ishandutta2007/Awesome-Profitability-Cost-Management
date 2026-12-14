@@ -1,0 +1,162 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e1b4b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for title text -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fbbf24;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for subtitle text -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#a5b4fc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#818cf8;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated flowing lines -->
+    <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:0" />
+      <stop offset="50%" style="stop-color:#fbbf24;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#fbbf24;stop-opacity:0" />
+    </linearGradient>
+    
+    <!-- Animated pulse circles -->
+    <radialGradient id="pulseGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#fbbf24;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Grid pattern -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.5" opacity="0.3"/>
+    </pattern>
+    
+    <!-- Glow filter for text -->
+    <filter id="textGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Soft glow filter for shapes -->
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle grid pattern overlay -->
+  <rect width="1200" height="300" fill="url(#gridPattern)" opacity="0.4"/>
+  
+  <!-- Animated flowing horizontal lines (background decorative) -->
+  <g opacity="0.15">
+    <line x1="0" y1="60" x2="1200" y2="60" stroke="url(#lineGradient)" stroke-width="2">
+      <animate attributeName="x1" values="0;-100;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1200;1100;1200" dur="8s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="120" x2="1200" y2="120" stroke="url(#lineGradient)" stroke-width="1.5">
+      <animate attributeName="x1" values="0;100;0" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1200;1300;1200" dur="10s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="180" x2="1200" y2="180" stroke="url(#lineGradient)" stroke-width="2">
+      <animate attributeName="x1" values="0;-80;0" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1200;1120;1200" dur="12s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="240" x2="1200" y2="240" stroke="url(#lineGradient)" stroke-width="1">
+      <animate attributeName="x1" values="0;120;0" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1200;1320;1200" dur="9s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Animated pulsing circles (background decorative) -->
+  <g opacity="0.2">
+    <circle cx="150" cy="80" r="30" fill="url(#pulseGradient)" filter="url(#softGlow)">
+      <animate attributeName="r" values="15;35;15" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1050" cy="220" r="25" fill="url(#pulseGradient)" filter="url(#softGlow)">
+      <animate attributeName="r" values="10;30;10" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.25;0.1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="30" r="20" fill="url(#pulseGradient)" filter="url(#softGlow)">
+      <animate attributeName="r" values="8;25;8" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.35;0.15" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="300" cy="270" r="22" fill="url(#pulseGradient)" filter="url(#softGlow)">
+      <animate attributeName="r" values="12;28;12" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="900" cy="100" r="18" fill="url(#pulseGradient)" filter="url(#softGlow)">
+      <animate attributeName="r" values="6;22;6" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.3;0.15" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Floating geometric shapes (background decorative) -->
+  <g opacity="0.12">
+    <polygon points="100,150 120,130 140,150 120,170" fill="#fbbf24">
+      <animateTransform attributeName="transform" type="rotate" values="0 120 150; 360 120 150" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.2;0.1" dur="6s" repeatCount="indefinite"/>
+    </polygon>
+    <rect x="1100" y="50" width="25" height="25" fill="#fbbf24" transform="rotate(45 1112.5 62.5)">
+      <animateTransform attributeName="transform" type="rotate" values="45 1112.5 62.5; 405 1112.5 62.5" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.25;0.1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <ellipse cx="400" cy="200" rx="30" ry="15" fill="#818cf8">
+      <animate attributeName="rx" values="20;35;20" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="ry" values="10;20;10" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.2;0.1" dur="7s" repeatCount="indefinite"/>
+    </ellipse>
+    <polygon points="850,250 870,230 890,250 870,270" fill="#fbbf24">
+      <animateTransform attributeName="transform" type="rotate" values="0 870 250; -360 870 250" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.18;0.1" dur="5.5s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+  
+  <!-- Foreground content - Title and Subtitle (always on top) -->
+  <g style="pointer-events: none;">
+    <!-- Title -->
+    <text x="600" y="135" text-anchor="middle" 
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+          font-size="48" font-weight="800" 
+          fill="url(#titleGradient)" filter="url(#textGlow)"
+          dominant-baseline="middle">
+      Awesome Profitability &amp; Cost Management
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="190" text-anchor="middle" 
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+          font-size="20" font-weight="400" 
+          fill="url(#subtitleGradient)"
+          dominant-baseline="middle">
+      Curated SaaS Platforms &amp; Open-Source Building Blocks for EPM, Margin Analysis &amp; Cost Allocation
+    </text>
+    
+    <!-- Decorative separator line -->
+    <line x1="400" y1="220" x2="800" y2="220" stroke="#fbbf24" stroke-width="2" opacity="0.6">
+      <animate attributeName="stroke-dashoffset" values="0;400;0" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite"/>
+    </line>
+    
+    <!-- Small indicator tags -->
+    <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">
+      <text x="600" y="255" text-anchor="middle" fill="#fbbf24" opacity="0.8">📊 SaaS Platforms</text>
+      <text x="600" y="272" text-anchor="middle" fill="#818cf8" opacity="0.8">🔧 Open-Source Components</text>
+    </g>
+  </g>
+</svg>
