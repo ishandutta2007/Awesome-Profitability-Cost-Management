@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Profitability-Cost-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Profitability-Cost-Management?style=flat-square&logo=github&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Profitability-Cost-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Profitability-Cost-Management?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Profitability-Cost-Management/forks"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Profitability-Cost-Management?style=flat-square&logo=github&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Profitability-Cost-Management/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Profitability-Cost-Management?style=flat-square&logo=github&color=red" alt="GitHub Issues" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Profitability-Cost-Management/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Profitability-Cost-Management?style=flat-square&color=green" alt="License" /></a>
@@ -53,7 +53,7 @@ The **Enterprise Performance Management (EPM) & Profitability Analysis market** 
 
 ## 🔧 Open-Source GitHub Projects
 
-| Stars | Project | Description | License | Best For |
+| GitHub_Stars | Project | Description | License | Best For |
 |-------|---------|-------------|---------|----------|
 | [![Apache Superset Stars](https://img.shields.io/github/stars/apache/superset?style=social&label=Stars&color=white)](https://github.com/apache/superset/stargazers) | **[Apache Superset](https://github.com/apache/superset)** | Modern BI platform with SQL Lab, dashboards, semantic layer, and 50+ viz types. Powers self-serve analytics for cost & profitability reporting. | Apache-2.0 | Teams needing full-featured open-source BI for profitability dashboards & ad-hoc analysis |
 | [![Metabase Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&label=Stars&color=white)](https://github.com/metabase/metabase/stargazers) | **[Metabase](https://github.com/metabase/metabase)** | Zero-config BI: question builder, dashboards, pulses, embeddable charts. Great for finance self-serve on cost/profitability data. | AGPL-3.0 | Finance teams wanting simple, embeddable BI without SQL expertise |
@@ -71,7 +71,7 @@ The **Enterprise Performance Management (EPM) & Profitability Analysis market** 
 | [![Konsolidat Stars](https://img.shields.io/github/stars/grynn-in/konsolidat?style=social&label=Stars&color=white)](https://github.com/grynn-in/konsolidat/stargazers) | **[Konsolidat](https://github.com/grynn-in/konsolidat)** | Production-grade IFRS/GAAP consolidation: intercompany elimination, NCI ownership trees, CTA FX, 26 close assertions via ClickHouse/dbt/Excel. | Apache-2.0 | Finance teams needing open-source financial consolidation with audit-ready close assertions |
 | [![Cubes Stars](https://img.shields.io/github/stars/cubes-dev/cubes?style=social&label=Stars&color=white)](https://github.com/cubes-dev/cubes/stargazers) | **[Cubes](https://github.com/cubes-dev/cubes)** | Lightweight Python framework for ROLAP: hierarchical rollups, aggregated browsing, data cube slicing. | MIT | Python-centric teams wanting lightweight OLAP layer for cost/profitability rollups |
 
-> **Sorting**: By GitHub stars (descending). Star badges link directly to each repo's stargazers page. Click to see community interest!
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link directly to each repo's stargazers page. Click to see community interest!
 
 ### Additional Strong Open-Source Options
 
